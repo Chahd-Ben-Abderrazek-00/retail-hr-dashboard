@@ -52,7 +52,7 @@ The VP of Human Resources and the Head of Retail & Supply Chain Operations, who 
 - **Model:** two fact tables and four dimensions with one-to-many relationships, a marked date table, and 13 DAX measures, each checked against a known total.
 - **Design:** one layout across the three pages: KPI cards with comparisons, two or three charts, and Insight and Action boxes.
 
-The full write-up, including the data-quality findings, relationships, measures and design decisions, is in [`docs/Process_Document.pdf`](docs/Process_Document.pdf). The presentation is in [`docs/Final_Presentation.pdf`](docs/Final_Presentation.pdf).
+
 
 
 
