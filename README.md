@@ -19,9 +19,12 @@ The VP of Human Resources and the Head of Retail & Supply Chain Operations, who 
 
 | Page | Preview |
 |---|---|
-| Payroll & Overtime | ![Payroll and overtime](images/page1_payroll.png) |
-| Leave & Approval | ![Leave and approval](images/page2_leave.png) |
-| Headcount, Attrition & Settlements | ![Headcount, attrition and settlements](images/page3_headcount.png) |
+| Payroll & Overtime | ![Payroll and overtime](<img width="867" height="482" alt="page1_payroll" src="https://github.com/user-attachments/assets/48b3f2e0-d64e-4baf-86c1-9b5b1aeff2cd" />
+) |
+| Leave & Approval | ![Leave and approval](<img width="869" height="483" alt="page2_leave" src="https://github.com/user-attachments/assets/3957f3e6-4c8d-4c79-b9e4-0e2614ebec60" />
+) |
+| Headcount, Attrition & Settlements | ![Headcount, attrition and settlements](<img width="865" height="484" alt="page3_headcount" src="https://github.com/user-attachments/assets/bbcb6a16-02d6-4fdb-8c99-429c78e4fd8d" />
+) |
 
 ## Key findings
 
